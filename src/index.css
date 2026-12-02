@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --navy: #00235a;
+  --navy-2: #1f3e71;
+  --orange: #f37021;
+  --orange-hover: #e55a1a;
+  --pale: #f0f9fd;
+  --bg: #f9f9f9;
+  --ink: #0d1b33;
+  --muted: #4e5d78;
+  --line: #dfe6ef;
+  --radius: 10px;
+  font-family: 'Red Hat Display', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; min-width: 320px; }
+a { color: inherit; }
+h1, h2, h3, p { margin: 0; }
+::selection { background: var(--orange); color: #fff; }
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
